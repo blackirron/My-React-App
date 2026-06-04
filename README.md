@@ -1,4 +1,6 @@
-# React Component Lab
+# my-react-app
+Built while watching the lecture of Bro Code - (https://www.youtube.com/@BroCodez) on React Full Course. 'Twas fun, got to learn many things, built few web applications in jsx and yeah, I went ahead, sat back, relaxed and enjoyed the show - as he says, but also enjoyed the coding part too. And the result? Here itis.. 
+## React Component Lab
 
 A lightweight, Vite-powered React playground showcasing a collection of fundamental utility components and interactive web applications. This repository serves as a sandbox for mastering React hooks (`useState`, `useEffect`, `useRef`), conditional rendering, and state management.
 
